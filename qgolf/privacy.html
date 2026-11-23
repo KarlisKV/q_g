@@ -55,25 +55,28 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-family:var(--mono);f
 
 <div class="kicker">Q-Golf for iPhone and Apple Watch</div>
 <h1>Privacy policy</h1>
-<p class="lede">Last updated 17 November 2026, for version 1.4.</p>
+<p class="lede">Updated 23 November 2026. The account sync described below applies from version 1.5.</p>
 
 <div class="box">
-<p><strong>The short version.</strong> Q-Golf keeps your rounds and shots on your iPhone. The Apple Watch app sends what it records straight to your own iPhone. There is no advertising, no analytics and no tracking. From version 1.4 there is an optional Friends feature: if you sign in for it, a small profile is stored on our server so your friends can see it. Course ratings you add or correct while signed in are shared with other players. Without signing in, nothing about you is stored on our server. The app also goes online for the weather on the course and to look up golf courses.</p>
+<p><strong>The short version.</strong> You can track golf on your iPhone without an account. In version 1.5, signing in also syncs your saved and future rounds, including precise shot positions, with your Q-Golf account. Your friends can see the trophies you add to your profile. Players in a shared round can see its group scorecard. The app also goes online for weather, courses and shared course ratings.</p>
 </div>
 
 <h2>Who is responsible</h2>
 <p>Q-Golf is made by Q-Branch SIA, a company registered in Riga, Latvia. For anything about this policy or your data, write to <a href="mailto:kvelins@gmail.com?subject=Q-Golf">kvelins@gmail.com</a>.</p>
 
 <h2>What the app stores on your iPhone</h2>
-<p>All of this is saved on your iPhone only:</p>
+<p>Your iPhone stores the following data:</p>
 <ul>
 <li><strong>Rounds and shots.</strong> Where each shot was played from (GPS position), the club, the lie, the result, your scores and the statistics worked out from them.</li>
 <li><strong>Courses.</strong> The holes, tees, greens and hazards you add or map yourself.</li>
 <li><strong>Your settings.</strong> Your bag, goal handicap, units and tracking options.</li>
 <li><strong>Sensor recordings, if you turn them on.</strong> With “Record sensor data during rounds” switched on, the app logs the phone’s motion sensors and GPS fixes for the whole round so shot detection can be improved. These files stay on the phone unless you choose to export one yourself.</li>
 </ul>
-<p>We cannot see any of it. If your iPhone is backed up to iCloud or to a computer, the app’s data is part of that backup under Apple’s terms, the same as for any other app.</p>
+<p>If your iPhone is backed up to iCloud or to a computer, the app’s data is part of that backup under Apple’s terms, the same as for any other app.</p>
 
+<h2>Round sync in version 1.5</h2>
+<p>When you sign in, Q-Golf sends existing and new solo and group rounds to Supabase under your player ID. The saved record includes the course, tees, holes, scores, notes, shot order and times, clubs, lies, distances, penalties, precise start, aim and end coordinates, GPS accuracy and swing measurements when available. Edits sync when the phone can reach the service. Q-Branch uses these records to operate round sync and can use gameplay measurements to develop statistics and handicap benchmarks.</p>
+<p>Your detailed shot records are private to your account within the app. When you add other players, the shared scorecard includes the course, player IDs or guest names, hole scores and putts.</p>
 <h2>Friends and your profile (optional)</h2>
 <p>Friends is switched on only if you sign in with Sign in with Apple. The app does not ask Apple for your name or email. When you sign in we store, on our server:</p>
 <ul>
@@ -82,8 +85,8 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-family:var(--mono);f
 <li><strong>Your friend code</strong> and whether your profile is public or private.</li>
 <li><strong>Your friends list:</strong> the requests you sent and received, and players you blocked or reported, with the reason you gave.</li>
 </ul>
-<p><strong>Who can see it.</strong> Your golfer, badges and “plays like” figures are shown only to friends you have accepted. Your name, username, handicap and golfer are shown to anyone who finds you by searching (public profiles only) or who has your friend code, and to a player you have sent a request to. Your rounds and shots are never uploaded and are not visible to friends.</p>
-<p><strong>Why we use it.</strong> Only to run the Friends feature you asked for. The legal basis is performing that service for you (GDPR Article 6(1)(b)).</p>
+<p><strong>Who can see it.</strong> Your golfer, badges and “plays like” figures are shown only to friends you have accepted. Your name, username, handicap and golfer are shown to anyone who finds you by searching (public profiles only) or who has your friend code, and to a player you have sent a request to. Friends can also view your Trophy Cabinet, including trophy details and pictures you choose to add.</p>
+<p><strong>Why we use it.</strong> We use profile information to provide Friends and the Trophy Cabinet. The legal basis is performing that service for you (GDPR Article 6(1)(b)).</p>
 
 <h2>Shared course ratings</h2>
 <p>Course rating, slope and scorecard data for each tee are downloaded from our server when you pick a course; that request carries the course, not who you are. If you add or correct a rating while signed in, the new value is saved for every player, together with a record of which account changed it and when, so a wrong entry can be undone. Signed out, a rating you type stays on your phone.</p>
@@ -109,7 +112,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-family:var(--mono);f
 <div class="scroll"><table>
 <thead><tr><th>Service</th><th>When</th><th>What is sent</th></tr></thead>
 <tbody>
-<tr><td><a href="https://supabase.com/privacy">Supabase</a>, which hosts our Friends and course-rating database in the EU (Frankfurt)</td><td data-l="When">When you sign in for Friends, open Friends, or pick a course</td><td data-l="What is sent">Your profile and friends list if you are signed in; the course you picked; a rating you add or correct while signed in</td></tr>
+<tr><td><a href="https://supabase.com/privacy">Supabase</a>, which hosts our account, round, trophy and course-rating data in the EU (Frankfurt)</td><td data-l="When">When you sign in, sync rounds or trophies, use Friends, or pick a course</td><td data-l="What is sent">Account and profile information, signed-in round records including precise shot locations, group scorecards, trophy details and pictures, course lookups and rating corrections</td></tr>
 <tr><td><a href="https://www.apple.com/legal/privacy/">Apple</a> (Sign in with Apple)</td><td data-l="When">When you sign in for Friends</td><td data-l="What is sent">Apple confirms it is you; we do not ask for your name or email</td></tr>
 <tr><td>The Q-Golf course library, on a server we run</td><td data-l="When">When you search for a course or add one</td><td data-l="What is sent">The name you typed or the course you chose</td></tr>
 <tr><td><a href="https://open-meteo.com/en/terms">Open-Meteo</a></td><td data-l="When">During a round, if “Weather and wind” is on</td><td data-l="What is sent">Your position, rounded to about 10 metres, to get the current weather</td></tr>
@@ -123,15 +126,15 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-family:var(--mono);f
 <li>No advertising and no advertising identifiers.</li>
 <li>No analytics, crash-reporting or tracking libraries from third parties.</li>
 <li>No selling of data, and no sharing beyond the hosting described above.</li>
-<li>No upload of your rounds, shots, locations or Health data to our server.</li>
+<li>Apple Health workout records stay in Apple Health.</li>
 </ul>
 
 <h2>Deleting your data</h2>
-<p><strong>On your phone.</strong> Delete a round, a course or a recording inside the app and it is gone from the phone. Deleting the app removes everything it stored there. Golf workouts already saved to Health stay there until you delete them in the Health app.</p>
-<p><strong>Your account.</strong> In the app, open Friends › Your profile › Delete account, or Settings › Q-Golf account › Delete account. This removes your account, profile, friends list, requests, blocks and reports from our server straight away. Course ratings you corrected stay, because other players rely on them, but they are no longer linked to you. Signing out does not delete anything; it only stops the app using the account on that phone. You can also email us and we will delete the account for you.</p>
+<p><strong>On your phone.</strong> Delete a round, a course or a recording inside the app and it is gone from the phone. Deleting a synced round also removes its private server record when Q-Golf next syncs with that account. Deleting the app removes its local data. Golf workouts already saved to Health stay there until you delete them in the Health app.</p>
+<p><strong>Your account.</strong> In the app, open Friends › Your profile › Delete account, or Settings › Q-Golf account › Delete account. This removes your account, private round records, profile, trophies, friends list, requests, blocks and reports from our server. Course ratings you corrected stay, because other players rely on them, but they are no longer linked to you. Signing out does not delete anything; it only stops the app using the account on that phone. You can also email us and we will delete the account for you.</p>
 
 <h2>How long we keep it</h2>
-<p>Your profile and friends list are kept for as long as you have the account. Routine server logs at our hosting provider are kept for a short period under its own terms.</p>
+<p>Your profile and friends list are kept for as long as you have the account. Private round records and trophies are kept until you delete them or your account. Routine server logs at our hosting provider are kept for a short period under its own terms.</p>
 
 <h2>If you email us</h2>
 <p>If you write to us for support we will see your email address and whatever you send, and we use it only to answer you. If you send us a sensor recording to help fix a problem, we use it only for that and delete it when you ask.</p>
@@ -143,7 +146,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-family:var(--mono);f
 <p>Q-Golf is not aimed at children and does not knowingly collect data from them.</p>
 
 <h2>Changes</h2>
-<p>If the app starts handling data differently, this page will be updated before that version is released and the date at the top will change. Version 1.4 added the optional Friends feature and shared course ratings.</p>
+<p>If the app starts handling data differently, this page will be updated before that version is released and the date at the top will change. Version 1.5 adds private round sync, group scorecards and the Trophy Cabinet.</p>
 
 </div></main>
 <footer><div class="wrap">Q-Branch SIA · Riga, Latvia</div></footer>
